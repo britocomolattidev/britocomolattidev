@@ -15,22 +15,22 @@
 <!--METRICS:START-->
 | Indicador | Valor |
 | :--- | ---: |
-| 🧱 **Commits** | **314** |
+| 🧱 **Commits** | **319** |
 | 📦 **Repositórios com contribuição** | **8** |
-| ➕ **Linhas adicionadas** | **+524.252** |
-| ➖ **Linhas removidas** | **−901.183** |
-| 🗂️ **Arquivos alterados** | **5.710** |
-| 📅 **Dias ativos** | **25 de 41** |
-| ⚡ **Média de commits por dia ativo** | **12,6** |
+| ➕ **Linhas adicionadas** | **+524.868** |
+| ➖ **Linhas removidas** | **−901.238** |
+| 🗂️ **Arquivos alterados** | **5.733** |
+| 📅 **Dias ativos** | **26 de 42** |
+| ⚡ **Média de commits por dia ativo** | **12,3** |
 | 🔝 **Pico diário** | **40 commits (27/10/2026)** |
 | 🕘 **Horário mais produtivo** | **14h–15h (43 commits)** |
 | 📆 **Dia da semana mais produtivo** | **terça (119 commits)** |
 | 🧬 **Linguagens nos projetos** | **9** |
 | 🏢 **Organizações** | **1** |
-| 🔀 **Pull Requests abertos** | **31** |
-| ✅ **Pull Requests mergeados** | **27 (87%)** |
+| 🔀 **Pull Requests abertos** | **32** |
+| ✅ **Pull Requests mergeados** | **27 (84%)** |
 
-<sub>Atualizado automaticamente em 29/11/2026 14:19 (BRT) · inclui repositórios privados da organização.</sub>
+<sub>Atualizado automaticamente em 30/11/2026 18:49 (BRT) · inclui repositórios privados da organização.</sub>
 <!--METRICS:END-->
 
 ---
